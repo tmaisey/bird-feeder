@@ -24,7 +24,7 @@ After every edit, walk this table and update any doc whose "When to Use" matches
 
 | Path | Description | When to Use |
 | --- | --- | --- |
-| `README.md` | Public introduction and quick start | **Must** be updated when commands, files or the concept change |
+| `README.md` | Public introduction and quick start | **Must** be updated when commands, files or the concept change. It tells the same story as `docs/page.template.html`: change both together |
 | `docs/PRD.md` | Requirements, decisions, exclusions, sources | Read before changing the design. **Must** be updated when a requirement or decision changes |
 | `docs/SPEC.json` | Feature and test backlog | Update **before** writing any code, and again when tests pass |
 | `docs/PRINTING.md` | Print, assembly, hanging and cleaning guide | **Must** be updated when parts, joints, drains, eyelet or weight change |
