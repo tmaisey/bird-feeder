@@ -13,7 +13,7 @@ uv run python -m feeder.build    # writes models/*.stl
 uv run pytest
 uv run python -m feeder.render   # writes renders/cad-*.png
 uv run --script scripts/garden_render.py ASSET_DIR   # writes renders/garden-*.jpg (see its docstring)
-uv run python scripts/build_page.py   # writes docs/how-it-was-built.html
+uv run python scripts/build_page.py   # writes how-it-was-built.html
 ```
 
 Tests cannot judge looks. After any shape change, render and **look at the images**.
@@ -29,7 +29,7 @@ After every edit, walk this table and update any doc whose "When to Use" matches
 | `docs/SPEC.json` | Feature and test backlog | Update **before** writing any code, and again when tests pass |
 | `docs/PRINTING.md` | Print, assembly, hanging and cleaning guide | **Must** be updated when parts, joints, drains, eyelet or weight change |
 | `docs/page.template.html` | Source of the write-up | Edit when the design story or any quoted figure changes, then run `build_page.py` |
-| `docs/how-it-was-built.html` | Generated one-file write-up | Never edit; rebuild it after new renders |
+| `how-it-was-built.html` | Generated one-file write-up | Never edit; rebuild it after new renders |
 | `feeder/sdf.py` | Shape primitives and voxel field | Edit to add a new kind of primitive |
 | `feeder/design.py` | All dimensions and the sculpture itself | Edit to change the shape |
 | `feeder/build.py` | Meshing, splitting, STL export | Run to generate STLs; edit for part or joint changes |

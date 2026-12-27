@@ -6,7 +6,7 @@ from pathlib import Path
 from PIL import Image
 
 ROOT = Path(__file__).parent.parent
-PAGE = ROOT / "docs" / "how-it-was-built.html"
+PAGE = ROOT / "how-it-was-built.html"
 
 
 def test_fn010_cad_snapshots():

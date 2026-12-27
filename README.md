@@ -9,7 +9,7 @@ Birds feed from a bowl in the hollow through the cat's body, and its curled tail
 The sculpture is Python code that generates 3D-printable STL files. The garden image is a computer render;
 **nothing has been test-printed yet**.
 
-**[How it was built](docs/how-it-was-built.html)** is an illustrated, one-file write-up. Open it in a browser.
+**[How it was built](how-it-was-built.html)** is an illustrated, one-file write-up. Open it in a browser.
 
 ## Make one
 

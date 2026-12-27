@@ -132,7 +132,7 @@
     "description": "README and a one-file HTML write-up of how it was built",
     "roadmap": "v1.1",
     "steps": [
-      "Build docs/how-it-was-built.html",
+      "Build how-it-was-built.html",
       "Verify every image is embedded and nothing loads from the network",
       "Verify README links resolve"
     ],

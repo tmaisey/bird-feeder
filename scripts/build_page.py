@@ -27,9 +27,9 @@ def embed(match):
 
 
 def main():
-    """Writes docs/how-it-was-built.html."""
+    """Writes how-it-was-built.html."""
     html = (ROOT / "docs" / "page.template.html").read_text()
-    out = ROOT / "docs" / "how-it-was-built.html"
+    out = ROOT / "how-it-was-built.html"
     out.write_text(re.sub(r"\{\{img:([\w-]+)\}\}", embed, html))
     print(f"{out}: {out.stat().st_size / 1e6:.1f} MB")
 
