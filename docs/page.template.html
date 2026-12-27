@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leaping cat feeder</title>
+<meta name="claude:search" content="An illustrated write-up of how a hanging bird feeder shaped like a leaping tabby cat and three sparrows was designed for 3D printing. It has garden renders, CAD drawings and a small interactive demo of blended shapes.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121713);--ink:light-dark(#18211b,#e9ede6);--soft:light-dark(#526057,#a9b5aa);--stone:light-dark(#dde2da,#202922);--line:light-dark(#c3cbc1,#3a463d);--deep:#1d2a20;--leaf:#c9dc6a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Avenir Next",Avenir,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2{font-family:"Gill Sans","Gill Sans MT","Gill Sans Nova",Optima,Candara,sans-serif;font-weight:400;text-wrap:balance;margin:0}
+h1{font-size:clamp(36px,5.2vw,60px);line-height:1.04}
+h2{font-size:clamp(28px,3.4vw,42px);line-height:1.1;margin-bottom:.5em}
+p{margin:0 0 1em;max-width:62ch}p:last-child{margin-bottom:0}
+.band{padding:clamp(48px,7vw,104px) max(5vw,20px)}
+.in{max-width:1240px;margin:auto}
+.two{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,80px);align-items:center}
+.two.flip{grid-template-columns:minmax(0,6fr) minmax(0,5fr)}
+.deep{background:var(--deep);color:#eef2ea;--soft:#b4c1b3;--line:#45564a}
+.stone{background:var(--stone)}
+.hero img{width:100%;height:min(66vh,760px);object-fit:cover;object-position:63% 50%}
+.hero .band{padding-block:clamp(28px,4vw,52px)}
+.hero .in{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(16px,4vw,64px);align-items:end}
+.hero p{font-size:19px;line-height:1.5}
+figure{margin:0}figcaption{font-size:14px;line-height:1.45;color:var(--soft);margin-top:10px;max-width:60ch}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,28px);margin-top:clamp(28px,4vw,56px)}
+.match img{aspect-ratio:4/5;object-fit:cover}
+.pair img,.plate{width:100%;background:#f4f4f1}
+dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin:clamp(28px,4vw,52px) 0 0;border-top:1px solid var(--line);padding-top:22px}
+dt{font-size:14px;color:var(--soft);line-height:1.4}dd{margin:0 0 4px;font-size:clamp(28px,3.4vw,42px);line-height:1.1;font-family:"Gill Sans","Gill Sans MT",Optima,Candara,sans-serif}
+dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+canvas{display:block;width:100%;aspect-ratio:16/10;touch-action:none;cursor:grab}
+label{display:block;font-size:15px;margin-top:14px}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:#5f7f3a;font-size:16px}
+input:focus-visible,a:focus-visible{outline:3px solid #7e9c3f;outline-offset:3px}
+ul{margin:0;padding:0;list-style:none}li{padding:16px 0;border-top:1px solid var(--line)}li b{font-weight:600}
+a{color:inherit;text-underline-offset:3px}
+footer{font-size:15px;color:var(--soft)}
+@media(max-width:760px){.two,.two.flip,.hero .in{grid-template-columns:minmax(0,1fr)}.two.flip figure{order:2}dl{grid-template-columns:repeat(2,minmax(0,1fr))}.pair{grid-template-columns:minmax(0,1fr)}.hero img{height:min(62vh,560px)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero deep">
+  <img src="{{img:garden-wide}}" alt="A polished marble cat hanging from a tree branch by a cord, paws raised to catch the tails of two sparrows, with a softly blurred garden behind">
+  <div class="band"><div class="in">
+    <h1>A tabby that catches birds, and feeds them</h1>
+    <p>A hanging bird feeder, half a metre tall, in the spirit of Barbara Hepworth. It was sculpted entirely in code and is ready to 3D print. The garden pictures are computer renders in a marble finish.</p>
+  </div></div>
+</header>
+
+<main>
+<section class="band"><div class="in two flip">
+  <figure><img src="{{img:garden-hero}}" alt="The whole sculpture: a leaping cat holding two sparrows by the tail, their wings overlapping a third sparrow on the cord"></figure>
+  <div>
+    <h2>The animals hold each other up</h2>
+    <p>The brief was a cat leaping at three sparrows. The puzzle was what joins them, since everything has to hang from one string.</p>
+    <p>Here, nothing extra does. Each front paw has just caught a sparrow by the tail. Those two birds spread their wings over the wings of a third, and the third carries the string.</p>
+    <p>Together they form a ring around open air. Hepworth made her first pierced sculpture in 1932, and the hole became her signature. This piece has two: the ring, and the hollow where the birds feed.</p>
+  </div>
+</div></section>
+
+<section class="band stone"><div class="in">
+  <h2>The first version had a post in disguise</h2>
+  <p>In the first design, the cat's tail grew into a branch that carried the birds. It worked, but it looked like plumbing, and its evenly spaced rings looked machined. The second version removed the branch, rebuilt the anatomy, and let the stripes taper, break and fork.</p>
+  <div class="pair match">
+    <figure><img src="{{img:first-version}}" alt="Early grey model with a thick ringed tail rising into a branch that holds three birds"><figcaption>First version: a tail that doubles as a branch.</figcaption></figure>
+    <figure><img src="{{img:cad-three-quarter}}" alt="Final grey CAD model with the cat's paws linked directly to the sparrows"><figcaption>Final version: paws, tails and wings do the work.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band"><div class="in two">
+  <div>
+    <h2>Shapes that melt together</h2>
+    <p>Most 3D models are built from triangles. This one starts as distances: for any point in space, the code knows how far it is from the surface.</p>
+    <p>Blend two distances and the shapes flow into each other, like clay pressed together. That is how a thigh becomes a hip without a seam. The stripes, eyes and feathers are then carved in the same way.</p>
+    <p>Drag the circles, or change the blend, to see it work.</p>
+  </div>
+  <div>
+    <canvas id="blend" role="img" aria-label="Two circles that melt into one another as the blend slider increases"></canvas>
+    <label for="amount">Blend</label>
+    <input id="amount" type="range" min="0" max="100" value="62">
+  </div>
+</div></section>
+
+<section class="band deep"><div class="in">
+  <div class="two">
+    <div>
+      <h2>A face worth looking at</h2>
+      <p>The cat gazes up past its paws. Brow, cheeks, whisker pads and chin are separate forms, blended, with almond eyes set into carved sockets.</p>
+      <p>The stripes follow each limb's own direction and fade towards the belly, as they do on a mackerel tabby. They are grooves up to 2 mm deep, so they show in any single material and can be painted.</p>
+    </div>
+    <figure><img src="{{img:garden-detail}}" alt="Close view of the marble cat's upturned face between its raised paws, with the three sparrows above"></figure>
+  </div>
+  <div class="pair">
+    <figure><img src="{{img:cad-face}}" alt="Grey CAD close-up of the cat's face"><figcaption>The carved surface.</figcaption></figure>
+    <figure><img src="{{img:cad-mesh}}" alt="The same view with the triangle mesh drawn on the surface"><figcaption>The same surface as triangles: 666,000 in the whole model.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band"><div class="in two flip">
+  <figure><img src="{{img:garden-feeding}}" alt="The oval hollow through the cat's body with a bowl of sunflower seed, and the tail curling beneath it"></figure>
+  <div>
+    <h2>Dinner is inside the cat</h2>
+    <p>An oval hollow runs right through the body, so the cat is its own roof and birds can see out both ways. The tail curls round beneath the opening as a perch.</p>
+    <p>The seed sits in a small, curved bowl with three drains. It is small on purpose. The British Trust for Ornithology <a href="https://www.bto.org/sites/default/files/bt125-23-25_0.pdf">notes a halt to sales of flat-surface feeders</a> amid research into feeders and disease, so this one holds only a day or two of food and is easy to wipe clean.</p>
+    <p>Everything else is one closed solid. Birds and insects cannot get in.</p>
+  </div>
+</div></section>
+
+<section class="band stone"><div class="in">
+  <h2>Could wingtips really hold a cat?</h2>
+  <p>That was the risk in this design, so it was simulated before it was accepted. The model was split into small cubes, held at the forearms and pulled upwards at the string with a force of 5 kg, about six times its loaded weight.</p>
+  <dl>
+    <div><dt>peak stress, against a 10 MPa design limit</dt><dd>6 MPa</dd></div>
+    <div><dt>estimated weight, printed with light infill</dt><dd>0.7 kg</dd></div>
+    <div><dt>calculated lean from upright when hung</dt><dd>0.4°</dd></div>
+    <div><dt>seed in the bowl</dt><dd>75 ml</dd></div>
+  </dl>
+</div></section>
+
+<section class="band"><div class="in">
+  <figure><img class="plate" src="{{img:cad-sheet}}" alt="Dimensioned drawing showing front, left side, back and top views: 500 mm tall, 223 mm wide, 217 mm deep"></figure>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in two flip">
+  <figure><img class="plate" src="{{img:cad-exploded}}" alt="Exploded view of the three printed parts: birds with forearms, body, and legs, with four pins between them"></figure>
+  <div>
+    <h2>Three parts, one sculpture</h2>
+    <p>There is one file for a large printer, and a three-part set for a home printer with 250 mm of room in each direction. Four hidden pins line up the joints.</p>
+    <p>The upper cut passes through the forearms and steps around the head, so no seam ever crosses the face.</p>
+    <p>ASA plastic will last longest in the sun. Glue the parts with waterproof epoxy, seal the seams, then load-test it before hanging.</p>
+  </div>
+</div></section>
+
+<section class="band deep"><div class="in two">
+  <h2>What the checks caught</h2>
+  <ul>
+    <li><b>A bowl with no lip.</b> The hollow had cut below its rim, so seed would have rolled out.</li>
+    <li><b>A wall that was too thin.</b> The front of the bowl was under 5 mm thick.</li>
+    <li><b>Stray threads.</b> A smoothing step pulled a few points out into hair-thin spikes.</li>
+    <li><b>A sliver of tail on the wrong part.</b> It showed up in the exploded drawing, and now has its own test.</li>
+  </ul>
+</div></section>
+</main>
+
+<footer class="band"><div class="in">
+  <p>Not yet test-printed: strength and weight are calculated. The garden scenes were path-traced in Blender's Cycles, with a real lens model for the blur. The garden backdrop and bark are CC0 scans from <a href="https://polyhaven.com/a/garden_nook">Poly Haven</a>. Hepworth reference: <a href="https://www.nationalgalleries.org/art-and-artists/artists/dame-barbara-hepworth">National Galleries of Scotland</a>.</p>
+</div></footer>
+
+<script>
+{
+const c=document.getElementById('blend'),s=document.getElementById('amount'),g=c.getContext('2d');
+const balls=[{x:.34,y:.35,r:.19},{x:.67,y:.25,r:.135}];let held=null;
+const field=(x,y,k)=>{const d=balls.map(b=>Math.hypot(x-b.x,y-b.y)-b.r),h=k>0?Math.max(k-Math.abs(d[0]-d[1]),0)/k:0;return Math.min(d[0],d[1])-h*h*k/4};
+const draw=()=>{
+  const w=c.width=Math.min(560,Math.round(c.clientWidth)),h=c.height=Math.round(w*.625),k=s.value/100*.5,im=g.createImageData(w,h),e=.004;
+  for(let j=0;j<h;j++)for(let i=0;i<w;i++){
+    const x=i/w,y=j/w,d=field(x,y,k),n=(j*w+i)*4;let v;
+    if(d<0){const t=Math.min(1,-d/.13),z=Math.sqrt(1-(1-t)**2),gx=(field(x+e,y,k)-d)/e,gy=(field(x,y+e,k)-d)/e,l=Math.max(0,(-gx*.5-gy*.65)*(1-z)+z*.62);v=[70+150*l,84+146*l,72+138*l]}
+    else{const m=Math.abs((d/.045)%1-.5)>.455;v=m?[160,176,150]:[221,226,218]}
+    im.data.set([...v,255],n)}
+  g.putImageData(im,0,0)};
+const at=e=>{const r=c.getBoundingClientRect();return{x:(e.clientX-r.left)/r.width,y:(e.clientY-r.top)/r.width}};
+c.addEventListener('pointerdown',e=>{const p=at(e);held=balls.reduce((a,b)=>Math.hypot(p.x-a.x,p.y-a.y)<Math.hypot(p.x-b.x,p.y-b.y)?a:b);c.setPointerCapture(e.pointerId)});
+c.addEventListener('pointermove',e=>{if(!held)return;const p=at(e);held.x=Math.min(.95,Math.max(.05,p.x));held.y=Math.min(.58,Math.max(.05,p.y));draw()});
+for(const t of['pointerup','pointercancel'])c.addEventListener(t,()=>{held=null});
+s.addEventListener('input',draw);const watch=new ResizeObserver(draw);watch.observe(c);
+}
+</script>
+</body>
+</html>

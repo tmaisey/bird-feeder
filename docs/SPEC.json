@@ -48,11 +48,12 @@
   {
     "id": "FN-005",
     "category": "functional",
-    "description": "Perch on both sides of the hollow",
+    "description": "The cat's tail curls round as the perch on one side; the other side has a rounded lip",
     "roadmap": "v1.0",
     "steps": [
-      "Verify an 11 mm rail on each side",
-      "Verify clear space between rail and body"
+      "Verify the tail passes level below the opening at a grippable thickness",
+      "Verify toe room between tail and body",
+      "Verify the far lip is solid and rounded"
     ],
     "passes": true
   },
@@ -81,7 +82,7 @@
   {
     "id": "FN-008",
     "category": "functional",
-    "description": "Tabby stripes and forehead M are carved grooves",
+    "description": "Natural, broken tabby stripes and forehead M are carved grooves",
     "roadmap": "v1.0",
     "steps": [
       "Compare against an unstriped cat",
@@ -98,6 +99,65 @@
       "Verify each part is one watertight solid within 250 mm on each axis",
       "Verify parts plus sockets equal the master volume",
       "Verify a pin fits at every joint"
+    ],
+    "passes": true
+  },
+  {
+    "id": "FN-010",
+    "category": "functional",
+    "description": "CAD-style snapshots: shaded with edges, orthographic views and an exploded assembly",
+    "roadmap": "v1.1",
+    "steps": [
+      "Run feeder.render",
+      "Verify the CAD sheet and exploded view are written",
+      "Look at the images"
+    ],
+    "passes": true
+  },
+  {
+    "id": "FN-011",
+    "category": "functional",
+    "description": "Photoreal render in polished stone, hanging from a garden tree with bokeh",
+    "roadmap": "v1.1",
+    "steps": [
+      "Run scripts/garden_render.py",
+      "Verify the image is written",
+      "Look at the image: stone, string, branch and blurred garden"
+    ],
+    "passes": true
+  },
+  {
+    "id": "FN-012",
+    "category": "functional",
+    "description": "README and a one-file HTML write-up of how it was built",
+    "roadmap": "v1.1",
+    "steps": [
+      "Build docs/how-it-was-built.html",
+      "Verify every image is embedded and nothing loads from the network",
+      "Verify README links resolve"
+    ],
+    "passes": true
+  },
+  {
+    "id": "FN-013",
+    "category": "functional",
+    "description": "The animals link directly: no branch, post or stem",
+    "roadmap": "v1.1",
+    "steps": [
+      "Verify each paw meets a sparrow's tail",
+      "Verify those sparrows' wings meet the lead sparrow's wings",
+      "Verify nothing else joins the cat to the birds"
+    ],
+    "passes": true
+  },
+  {
+    "id": "FN-014",
+    "category": "functional",
+    "description": "The linked animals safely carry the feeder",
+    "roadmap": "v1.1",
+    "steps": [
+      "Simulate the crown with 5 kg hung from the eyelet",
+      "Verify peak stress stays under 10 MPa, below typical ASA/PETG layer strength"
     ],
     "passes": true
   }
