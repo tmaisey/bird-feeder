@@ -1,0 +1,104 @@
+[
+  {
+    "id": "FN-001",
+    "category": "functional",
+    "description": "Master STL is one watertight solid about 50 cm tall",
+    "roadmap": "v1.0",
+    "steps": [
+      "Load the master STL",
+      "Verify watertight, one shell",
+      "Verify height is 490-510 mm"
+    ],
+    "passes": true
+  },
+  {
+    "id": "FN-002",
+    "category": "functional",
+    "description": "Feed hollow passes through the torso with a recessed seed bowl",
+    "roadmap": "v1.0",
+    "steps": [
+      "Probe the opening from side to side",
+      "Verify at least 60 x 70 mm is clear",
+      "Verify the bowl is at least 20 mm deep with a raised lip on both sides"
+    ],
+    "passes": true
+  },
+  {
+    "id": "FN-003",
+    "category": "functional",
+    "description": "Feed space is sealed from the rest of the sculpture",
+    "roadmap": "v1.0",
+    "steps": [
+      "Verify there are no internal voids",
+      "Verify solid material under and around the bowl except the drains"
+    ],
+    "passes": true
+  },
+  {
+    "id": "FN-004",
+    "category": "functional",
+    "description": "Bowl drains to the outside",
+    "roadmap": "v1.0",
+    "steps": [
+      "Trace each drain from bowl to open air",
+      "Verify it is clear and at most 5 mm wide"
+    ],
+    "passes": true
+  },
+  {
+    "id": "FN-005",
+    "category": "functional",
+    "description": "Perch on both sides of the hollow",
+    "roadmap": "v1.0",
+    "steps": [
+      "Verify an 11 mm rail on each side",
+      "Verify clear space between rail and body"
+    ],
+    "passes": true
+  },
+  {
+    "id": "FN-006",
+    "category": "functional",
+    "description": "Three sparrows above the cat, flying away from it",
+    "roadmap": "v1.0",
+    "steps": [
+      "Verify three birds, all above the cat",
+      "Verify each heading points away from the cat and that they diverge"
+    ],
+    "passes": true
+  },
+  {
+    "id": "FN-007",
+    "category": "functional",
+    "description": "Hangs upright from a string eyelet",
+    "roadmap": "v1.0",
+    "steps": [
+      "Verify the eyelet is open for string",
+      "Verify centre of mass gives less than 3 degrees of tilt, both as a solid and as a shell"
+    ],
+    "passes": true
+  },
+  {
+    "id": "FN-008",
+    "category": "functional",
+    "description": "Tabby stripes and forehead M are carved grooves",
+    "roadmap": "v1.0",
+    "steps": [
+      "Compare against an unstriped cat",
+      "Verify groove depth is 1-2.5 mm on torso, limbs, tail and forehead"
+    ],
+    "passes": true
+  },
+  {
+    "id": "FN-009",
+    "category": "functional",
+    "description": "Split parts fit a 25 cm printer and rejoin into the master",
+    "roadmap": "v1.0",
+    "steps": [
+      "Verify each part is one watertight solid within 250 mm on each axis",
+      "Verify parts plus sockets equal the master volume",
+      "Verify a pin fits at every joint"
+    ],
+    "passes": true
+  }
+]
