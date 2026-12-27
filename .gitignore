@@ -3,3 +3,6 @@ __pycache__/
 .pytest_cache/
 # Regenerate with: uv run python -m feeder.build
 models/
+# Regenerate with: scripts/package.sh
+/*.zip
+.DS_Store

@@ -36,6 +36,7 @@ After every edit, walk this table and update any doc whose "When to Use" matches
 | `feeder/strength.py` | Stress simulation of the paw, tail and wing links | Run after changing the arms or birds |
 | `feeder/render.py` | CAD images | Run after every shape change |
 | `scripts/garden_render.py` | Marble garden renders (Blender) | Run after shape changes that show; edit for materials or cameras |
+| `scripts/package.sh` | Makes `bird-feeder.zip` (git-ignored): tracked files plus STLs | Run to share the project; rerun after any change |
 | `scripts/build_page.py` | Embeds images into the write-up | Run after changing the template or renders |
 | `tests/test_presentation.py` | Checks images, README and write-up | Run after rebuilding the write-up |
 | `tests/test_models.py` | Checks on the generated STLs | Run after every build |
